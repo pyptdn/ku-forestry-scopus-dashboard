@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KU Forestry Research Dashboard — Scopus</title>
+<meta name="description" content="แดชบอร์ดผลงานวิจัยคณะวนศาสตร์ มหาวิทยาลัยเกษตรศาสตร์ จากข้อมูล Scopus">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌲%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" class="ku">
+  <div class="ku-topbar">
+    <a href="#/" class="ku-brand">KU Forestry · Scopus Dashboard</a>
+    <span id="ku-updated" class="ku-muted"></span>
+  </div>
+  <main id="view" class="ku-main">
+    <p class="ku-empty">กำลังโหลดข้อมูล…</p>
+  </main>
+  <footer class="ku-footer">
+    <details class="ku-def">
+      <summary>คำอธิบายตัวชี้วัดและข้อจำกัดของข้อมูล</summary>
+      <p><b>h-index</b> — จำนวน h ที่มากที่สุดซึ่งผู้วิจัยมีผลงาน h เรื่องที่ถูกอ้างอิงอย่างน้อย h ครั้ง ค่านี้เป็นค่า ณ วันที่ดึงข้อมูล ไม่ได้ย้อนคำนวณเป็นรายปี</p>
+      <p><b>การอ้างอิงสะสม / Cited by</b> — ยอดรวมตั้งแต่ตีพิมพ์จนถึงวันที่ดึงข้อมูล ไม่ใช่จำนวนการอ้างอิงที่ได้รับในปีใดปีหนึ่ง</p>
+      <p><b>ผลงานไม่ซ้ำ</b> — ระดับภาควิชาและคณะนับบทความที่อาจารย์หลายคนร่วมเขียนเพียงครั้งเดียว (ตามรหัส EID ของ Scopus) ส่วนระดับบุคคลนับทุกเรื่องที่เป็นผู้แต่ง</p>
+      <p><b>5 ปีล่าสุด</b> — ปีที่ตีพิมพ์ปีปัจจุบันย้อนหลัง 5 ปี เทียบกับ 5 ปีก่อนหน้านั้น · ปีปัจจุบันอาจยังไม่ครบปี</p>
+      <p><b>แหล่งข้อมูล</b> — Scopus Author Retrieval API และ Scopus Search API (Elsevier) ดึงอัตโนมัติจาก Mac ของคณะทุกวันที่ 1 ของเดือน · อาจารย์บางท่านยังไม่มี Scopus Author ID ในระบบ KUforest · การเผยแพร่สาธารณะต้องตรวจสอบเงื่อนไขการใช้ข้อมูลของ Elsevier ก่อน</p>
+      <p class="ku-muted">ซอร์สโค้ด: <a href="https://github.com/pyptdn/ku-forestry-scopus-dashboard" target="_blank" rel="noopener">GitHub</a> · ข้อมูลอัปเดตอัตโนมัติทุกเดือนจากเครื่อง Mac ของคณะวนศาสตร์</p>
+    </details>
+  </footer>
+</div>
+<script src="vendor/d3.v7.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

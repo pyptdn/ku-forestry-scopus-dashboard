@@ -1,0 +1,89 @@
+researcher_id,department,name_th,name_en,scopus_author_id,scopus_url,kuforest_h_index,h_index,document_count,citation_count,cited_by_count,status,snapshot_date,retrieved_at_utc
+1,การจัดการป่าไม้,ดร. ศุภศิษย์ ศรีอักขรินทร์,Supasit Sriarkarin,57203538264,https://www.scopus.com/authid/detail.uri?authorId=57203538264,4,4,6,137,127,ok,2026-12-01,2026-12-01T07:52:44+00:00
+2,การจัดการป่าไม้,ดร. สันติ สุขสอาด,santi Suksard,55359269700,https://www.scopus.com/authid/detail.uri?authorId=55359269700,1,1,1,59,59,ok,2026-12-01,2026-12-01T07:52:46+00:00
+3,การจัดการป่าไม้,ดร. พสุธา สุนทรห้าว,Pasuta Sunthornhao,39362459100,https://www.scopus.com/authid/detail.uri?authorId=39362459100,1,1,3,4,4,ok,2026-12-01,2026-12-01T07:52:47+00:00
+4,การจัดการป่าไม้,นาง รัชนี โพธิแท่น,Rachanee Pothitan,12759640600,https://www.scopus.com/authid/detail.uri?authorId=12759640600,3,3,5,60,58,ok,2026-12-01,2026-12-01T07:52:49+00:00
+5,การจัดการป่าไม้,ดร. ขวัญชัย ดวงสถาพร,Khwanchai Duangsathaporn,16308669200,https://www.scopus.com/authid/detail.uri?authorId=16308669200,7,7,20,372,306,ok,2026-12-01,2026-12-01T07:52:50+00:00
+6,การจัดการป่าไม้,ดร. วีระภาส คุณรัตนสิริ,Weeraphart Khunrattanasiri,57218917817,https://www.scopus.com/authid/detail.uri?authorId=57218917817,3,3,5,19,19,ok,2026-12-01,2026-12-01T07:52:52+00:00
+7,การจัดการป่าไม้,ดร. นิตยา เมี้ยนมิตร,Nittaya Mianmit,59231728400,https://www.scopus.com/authid/detail.uri?authorId=59231728400,3,3,12,23,19,ok,2026-12-01,2026-12-01T07:52:54+00:00
+8,การจัดการป่าไม้,ดร. พิชิต ลำใย,PICHIT LUMYAI,57200853655,https://www.scopus.com/authid/detail.uri?authorId=57200853655,5,5,16,57,46,ok,2026-12-01,2026-12-01T07:52:55+00:00
+9,การจัดการป่าไม้,ดร. กฤษฎาพันธุ์ ผลากิจ,Kritsadapan Palakit,57887234300,https://www.scopus.com/authid/detail.uri?authorId=57887234300,7,7,20,361,295,ok,2026-12-01,2026-12-01T07:52:57+00:00
+10,ชีววิทยาป่าไม้,ดร. วัฒนชัย ตาเสน,Wattanachai Tasen,12039129100,https://www.scopus.com/authid/detail.uri?authorId=12039129100,7,7,21,121,109,ok,2026-12-01,2026-12-01T07:52:58+00:00
+11,ชีววิทยาป่าไม้,ดร. พฤทธิ์ ราชรักษ์,Phruet Racharak,23493581400,https://www.scopus.com/authid/detail.uri?authorId=23493581400,6,6,13,114,107,ok,2026-12-01,2026-12-01T07:53:00+00:00
+12,ชีววิทยาป่าไม้,ดร. สุวิมล อุทัยรัศมี,SUWIMON UTHAIRATSAMEE,57220119760,https://www.scopus.com/authid/detail.uri?authorId=57220119760,6,6,20,137,114,ok,2026-12-01,2026-12-01T07:53:02+00:00
+13,ชีววิทยาป่าไม้,ดร. อุทัยวรรณ แสงวณิช,Uthaiwan Sangwanit,55661117000,https://www.scopus.com/authid/detail.uri?authorId=55661117000,6,6,7,73,61,ok,2026-12-01,2026-12-01T07:53:03+00:00
+14,ชีววิทยาป่าไม้,ดร. เดชา วิวัฒน์วิทยา,Decha Wiwatitaya,6508339674,https://www.scopus.com/authid/detail.uri?authorId=6508339674,10,10,24,439,387,ok,2026-12-01,2026-12-01T07:53:05+00:00
+15,ชีววิทยาป่าไม้,ดร. สุธีร์ ดวงใจ,Sutee Duangjai,16642355800,https://www.scopus.com/authid/detail.uri?authorId=16642355800,9,9,34,370,258,ok,2026-12-01,2026-12-01T07:53:06+00:00
+16,ชีววิทยาป่าไม้,ดร. นริศ ภูมิภาคพันธ์,Naris Bhumpakphan,35486629000,https://www.scopus.com/authid/detail.uri?authorId=35486629000,11,11,27,380,335,ok,2026-12-01,2026-12-01T07:53:08+00:00
+17,ชีววิทยาป่าไม้,ดร. ดอกรัก มารอด,Dokrak Marod,6506564600,https://www.scopus.com/authid/detail.uri?authorId=6506564600,16,16,71,879,719,ok,2026-12-01,2026-12-01T07:53:09+00:00
+18,ชีววิทยาป่าไม้,ดร. สราวุธ สังข์แก้ว,Sarawood Sungkaew,25646704400,https://www.scopus.com/authid/detail.uri?authorId=25646704400,15,15,67,1036,781,ok,2026-12-01,2026-12-01T07:53:11+00:00
+19,ชีววิทยาป่าไม้,ดร. ดวงใจ ศุขเฉลิม,Duangchai Sookchaloem,6504440965,https://www.scopus.com/authid/detail.uri?authorId=6504440965,4,4,8,29,29,ok,2026-12-01,2026-12-01T07:53:12+00:00
+20,ชีววิทยาป่าไม้,ดร. ยงยุทธ ไตรสุรัตน์,Yongyut Trisurat,15752404300,https://www.scopus.com/authid/detail.uri?authorId=15752404300,22,22,60,1387,1232,ok,2026-12-01,2026-12-01T07:53:14+00:00
+21,ชีววิทยาป่าไม้,ดร. รองลาภ สุขมาสรวง,Ronglarp Sukmasuang,55217699100,https://www.scopus.com/authid/detail.uri?authorId=55217699100,13,13,49,561,441,ok,2026-12-01,2026-12-01T07:53:16+00:00
+22,ชีววิทยาป่าไม้,ดร. นันทชัย พงศ์พัฒนานุรักษ์,Nantachai Pongpattananurak,54883862800,https://www.scopus.com/authid/detail.uri?authorId=54883862800,13,13,33,1754,1678,ok,2026-12-01,2026-12-01T07:53:17+00:00
+23,ชีววิทยาป่าไม้,ดร. วิจักขณ์ ฉิมโฉม,Vijak Chimchome,35409026900,https://www.scopus.com/authid/detail.uri?authorId=35409026900,7,7,17,158,132,ok,2026-12-01,2026-12-01T07:53:19+00:00
+24,ชีววิทยาป่าไม้,ดร. นิสา เหล็กสูงเนิน,Nisa Leksungnoen,54897960400,https://www.scopus.com/authid/detail.uri?authorId=54897960400,12,12,51,402,360,ok,2026-12-01,2026-12-01T07:53:20+00:00
+25,ชีววิทยาป่าไม้,ดร. ธารรัตน์ แก้วกระจ่าง,THARNRAT KAEWGRAJANG,55661099200,https://www.scopus.com/authid/detail.uri?authorId=55661099200,7,7,24,465,449,ok,2026-12-01,2026-12-01T07:53:22+00:00
+26,ชีววิทยาป่าไม้,ดร. วรงค์ สุขเสวต,Warong Suksavate,57195581053,https://www.scopus.com/authid/detail.uri?authorId=57195581053,14,14,78,573,441,ok,2026-12-01,2026-12-01T07:53:24+00:00
+27,ชีววิทยาป่าไม้,ดร. นันทิดา สุธรรมวงศ์,Nantida Sutummawong,36599233700,https://www.scopus.com/authid/detail.uri?authorId=36599233700,3,3,9,164,164,ok,2026-12-01,2026-12-01T07:53:25+00:00
+28,ชีววิทยาป่าไม้,นาย สถิตย์ ถิ่นกำแพง,Sathid Thinkampheang,57208260352,https://www.scopus.com/authid/detail.uri?authorId=57208260352,8,8,22,150,112,ok,2026-12-01,2026-12-01T07:53:27+00:00
+29,ชีววิทยาป่าไม้,ดร. ฉัตรพรรษ พงษ์เจริญ,Chattraphas Pongcharoen,57191738637,https://www.scopus.com/authid/detail.uri?authorId=57191738637,3,3,6,13,13,ok,2026-12-01,2026-12-01T07:53:28+00:00
+30,ชีววิทยาป่าไม้,ดร. พรชัย กลัดวงษ์,Pornchai Kladwong,57202470761,https://www.scopus.com/authid/detail.uri?authorId=57202470761,5,5,15,55,39,ok,2026-12-01,2026-12-01T07:53:30+00:00
+31,ชีววิทยาป่าไม้,ดร. วงศธร พุ่มพวง,Wongsatorn Phumphuang,57204105699,https://www.scopus.com/authid/detail.uri?authorId=57204105699,5,5,17,73,52,ok,2026-12-01,2026-12-01T07:53:32+00:00
+32,วนผลิตภัณฑ์,ดร. พิศุทธุ์ ศิริพันธุ์,Pisut Siripant,,(ไม่มีลิงก์ Scopus ในระบบ),,,,,,missing_author_id,,
+33,วนผลิตภัณฑ์,ดร. พงษ์ศักดิ์ เฮงนิรันดร์,Pongsak Hengniran,57219002142,https://www.scopus.com/authid/detail.uri?authorId=57219002142,2,2,3,16,16,ok,2026-12-01,2026-12-01T07:53:33+00:00
+34,วนผลิตภัณฑ์,ดร. สาวิตรี พิสุทธิ์พิเชฎฐ์,Sawitree Pisutpiched,6508003681,https://www.scopus.com/authid/detail.uri?authorId=6508003681,8,8,13,122,112,ok,2026-12-01,2026-12-01T07:53:35+00:00
+35,วนผลิตภัณฑ์,ดร. ประเทือง พุฒซ้อน,Pratuang Puthson,6506967003,https://www.scopus.com/authid/detail.uri?authorId=6506967003,4,4,9,118,118,ok,2026-12-01,2026-12-01T07:53:36+00:00
+36,วนผลิตภัณฑ์,ดร. ธีระ วีณิน,Teera Veenin,8725748500,https://www.scopus.com/authid/detail.uri?authorId=8725748500,3,3,7,87,83,ok,2026-12-01,2026-12-01T07:53:38+00:00
+37,วนผลิตภัณฑ์,ดร. วิวัฒน์ หาญวงศ์จิรวัฒน์,Wiwat Hanvongjirawat,,(ไม่มีลิงก์ Scopus ในระบบ),,,,,,missing_author_id,,
+38,วนผลิตภัณฑ์,นาย ทรงกลด จารุสมบัติ,Songklod Jarusombuti,6504560993,https://www.scopus.com/authid/detail.uri?authorId=6504560993,11,11,15,770,705,ok,2026-12-01,2026-12-01T07:53:39+00:00
+39,วนผลิตภัณฑ์,ดร. สมหวัง ขันตยานุวงศ์,Somwang Khantayanuwong,15060265600,https://www.scopus.com/authid/detail.uri?authorId=15060265600,12,12,26,389,361,ok,2026-12-01,2026-12-01T07:53:41+00:00
+40,วนผลิตภัณฑ์,ดร. พิชิต สมบูรณ์,PHICHIT SOMBOON,12141960900,https://www.scopus.com/authid/detail.uri?authorId=12141960900,5,5,24,100,87,ok,2026-12-01,2026-12-01T07:53:42+00:00
+41,วนผลิตภัณฑ์,ดร. ไตรรัตน์ เนียมสุวรรณ,Trairat Neimsuwan,11141842500,https://www.scopus.com/authid/detail.uri?authorId=11141842500,6,6,14,121,116,ok,2026-12-01,2026-12-01T07:53:44+00:00
+42,วนผลิตภัณฑ์,ดร. บัวผัน พวงศิลป์,Buapan Puangsin,55445046300,https://www.scopus.com/authid/detail.uri?authorId=55445046300,18,18,39,785,726,ok,2026-12-01,2026-12-01T07:53:46+00:00
+43,วนผลิตภัณฑ์,นาย กิติพงศ์ ตั้งกิจ,Kitipong Tangkit,57196082760,https://www.scopus.com/authid/detail.uri?authorId=57196082760,3,3,6,22,22,ok,2026-12-01,2026-12-01T07:53:47+00:00
+44,วนผลิตภัณฑ์,นาย ธีรัตว์ อาจสำอางค์,Theerat Ardsamang,57219143579,https://www.scopus.com/authid/detail.uri?authorId=57219143579,1,1,2,24,24,ok,2026-12-01,2026-12-01T07:53:49+00:00
+45,วนผลิตภัณฑ์,ดร. กรวิทย์ จิตต์บรรยงค์,Korawit Chitbanyong,57210596940,https://www.scopus.com/authid/detail.uri?authorId=57210596940,12,12,33,342,277,ok,2026-12-01,2026-12-01T07:53:50+00:00
+46,วนวัฒนวิทยา,ดร. สมพร แม่ลิ่ม,Somporn MAELIM,57195536717,https://www.scopus.com/authid/detail.uri?authorId=57195536717,3,3,4,26,26,ok,2026-12-01,2026-12-01T07:53:52+00:00
+47,วนวัฒนวิทยา,ดร. วาทินี สวนผกา,Wathinee Suanpaga,57200938130,https://www.scopus.com/authid/detail.uri?authorId=57200938130,3,3,5,15,14,ok,2026-12-01,2026-12-01T07:53:54+00:00
+48,วนวัฒนวิทยา,ดร. พรเทพ เหมือนพงษ์,Ponthep Meunpong,49361804500,https://www.scopus.com/authid/detail.uri?authorId=49361804500,6,6,29,138,135,ok,2026-12-01,2026-12-01T07:53:55+00:00
+49,วนวัฒนวิทยา,ดร. สันต์ เกตุปราณีต,San Kaitpraneet,23008985200,https://www.scopus.com/authid/detail.uri?authorId=23008985200,3,3,4,32,32,ok,2026-12-01,2026-12-01T07:53:57+00:00
+50,วนวัฒนวิทยา,ดร. ดำรง พิพัฒนวัฒนากุล,DAMRONG PIPATWATTANAKUL,6507572716,https://www.scopus.com/authid/detail.uri?authorId=6507572716,3,3,4,33,33,ok,2026-12-01,2026-12-01T07:53:58+00:00
+51,วนวัฒนวิทยา,ดร. รุ่งเรือง พูลศิริ,Roongreang Poolsiri,56205939900,https://www.scopus.com/authid/detail.uri?authorId=56205939900,6,6,9,82,79,ok,2026-12-01,2026-12-01T07:54:00+00:00
+52,วนวัฒนวิทยา,ดร. สคาร ทีจันทึก,Sakhan Teejuntuk,6505701770,https://www.scopus.com/authid/detail.uri?authorId=6505701770,5,5,9,157,151,ok,2026-12-01,2026-12-01T07:54:01+00:00
+53,วนวัฒนวิทยา,ดร. กอบศักดิ์ วันธงไชย,kobsak Wanthongchai,23978902900,https://www.scopus.com/authid/detail.uri?authorId=23978902900,5,5,11,112,102,ok,2026-12-01,2026-12-01T07:54:03+00:00
+54,วนวัฒนวิทยา,นางสาว มณฑาทิพย์ โสมมีชัย,Montathip Sommeechai,57188804269,https://www.scopus.com/authid/detail.uri?authorId=57188804269,3,3,6,24,24,ok,2026-12-01,2026-12-01T07:54:04+00:00
+55,วนวัฒนวิทยา,ดร. สาพิศ ดิลกสัมพันธ์,Sapit Diloksumpun,13407859400,https://www.scopus.com/authid/detail.uri?authorId=13407859400,12,12,28,435,395,ok,2026-12-01,2026-12-01T07:54:06+00:00
+56,วนวัฒนวิทยา,ดร. เจษฎา วงค์พรหม,JETSADA WONGPROM,57218999863,https://www.scopus.com/authid/detail.uri?authorId=57218999863,5,5,10,46,37,ok,2026-12-01,2026-12-01T07:54:07+00:00
+57,วนวัฒนวิทยา,ดร. ออ พรานไชย,Aor Pranchai,56321719400,https://www.scopus.com/authid/detail.uri?authorId=56321719400,6,6,12,133,122,ok,2026-12-01,2026-12-01T07:54:09+00:00
+58,วนวัฒนวิทยา,ดร. อรชา แซ่ตัน,ORRACHA SAE-TUN,57103554900,https://www.scopus.com/authid/detail.uri?authorId=57103554900,,8,10,354,313,ok,2026-12-01,2026-12-01T07:54:11+00:00
+59,วนวัฒนวิทยา,ดร. วิรงรอง ดวงใจ,Wirongrong Duangjai,55786014600,https://www.scopus.com/authid/detail.uri?authorId=55786014600,3,3,15,39,39,ok,2026-12-01,2026-12-01T07:54:12+00:00
+60,วนวัฒนวิทยา,นาย พิธีกร สุภาวงศ์,Piteekorn Supawong,,(ไม่มีลิงก์ Scopus ในระบบ),,,,,,missing_author_id,,
+61,วนวัฒนวิทยา,ดร. Michael Jenke,Michael Jenke,57194872127,https://www.scopus.com/authid/detail.uri?authorId=57194872127,7,7,19,142,138,ok,2026-12-01,2026-12-01T07:54:14+00:00
+62,วิศวกรรมป่าไม้,ดร. ชาคริต ณ ตะกั่วทุ่ง,Chakrit Na Takuathung,55340305200,https://www.scopus.com/authid/detail.uri?authorId=55340305200,4,4,9,32,31,ok,2026-12-01,2026-12-01T07:54:15+00:00
+63,วิศวกรรมป่าไม้,ดร. ขรรค์ชัย ประสานัย,khanchai prasanai,55315092600,https://www.scopus.com/authid/detail.uri?authorId=55315092600,2,2,3,16,15,ok,2026-12-01,2026-12-01T07:54:17+00:00
+64,วิศวกรรมป่าไม้,นาย ธีระพงษ์ ชุมแสงศรี,Theerapong Chumsangsri,,(ไม่มีลิงก์ Scopus ในระบบ),,,,,,missing_author_id,,
+65,วิศวกรรมป่าไม้,ดร. ปิยวัตน์ ดิลกสัมพันธ์,Piyawat Diloksumpun,57365754400,https://www.scopus.com/authid/detail.uri?authorId=57365754400,1,1,3,3,3,ok,2026-12-01,2026-12-01T07:54:18+00:00
+66,วิศวกรรมป่าไม้,ดร. วันชัย อรุณประภารัตน์,Wanchai Arunpraparut,24437469300,https://www.scopus.com/authid/detail.uri?authorId=24437469300,1,1,4,172,172,ok,2026-12-01,2026-12-01T07:54:20+00:00
+67,วิศวกรรมป่าไม้,ดร. พยัตติพล ณรงคะชวนะ,Payattipol Narangajavana,55349577000,https://www.scopus.com/authid/detail.uri?authorId=55349577000,0,0,1,0,0,ok,2026-12-01,2026-12-01T07:54:21+00:00
+68,วิศวกรรมป่าไม้,ดร. นพรัตน์ คัคคุริวาระ,Nopparat Kaakkurivaara,57199500075,https://www.scopus.com/authid/detail.uri?authorId=57199500075,10,10,34,259,223,ok,2026-12-01,2026-12-01T07:54:23+00:00
+69,วิศวกรรมป่าไม้,ดร. ลัดดาวรรณ เหรียญตระกูล,Laddawan Rianthakool,57430910300,https://www.scopus.com/authid/detail.uri?authorId=57430910300,3,3,6,18,17,ok,2026-12-01,2026-12-01T07:54:24+00:00
+70,วิศวกรรมป่าไม้,นาย จิรวัฒน์ ยิ่งดี,jirawat yingdee,59417134600,https://www.scopus.com/authid/detail.uri?authorId=59417134600,2,2,4,9,9,ok,2026-12-01,2026-12-01T07:54:26+00:00
+71,วิศวกรรมป่าไม้,ดร. Tomi Miikka Kaakkurivaara,Tomi Kaakkurivaara,55389484200,https://www.scopus.com/authid/detail.uri?authorId=55389484200,8,8,29,221,193,ok,2026-12-01,2026-12-01T07:54:28+00:00
+72,วิศวกรรมป่าไม้,นาย เดชฤทธิ์ สิทธิบาล,Detrit Sittibal,58782293100,https://www.scopus.com/authid/detail.uri?authorId=58782293100,2,2,2,32,32,ok,2026-12-01,2026-12-01T07:54:29+00:00
+73,อนุรักษ์วิทยา,ดร. ชัชชัย ตันตสิรินทร์,Chatchai Tantasirin,6505774589,https://www.scopus.com/authid/detail.uri?authorId=6505774589,16,16,30,1008,839,ok,2026-12-01,2026-12-01T07:54:31+00:00
+74,อนุรักษ์วิทยา,ดร. ยุทธพงษ์ คีรีมังคละ,YUTTHAPHONG KHEEREEMANGKLA,57189024491,https://www.scopus.com/authid/detail.uri?authorId=57189024491,1,1,2,16,16,ok,2026-12-01,2026-12-01T07:54:32+00:00
+75,อนุรักษ์วิทยา,ดร. แสงสรรค์ ภูมิสถาน,Sangsan Phumsathan,56676293300,https://www.scopus.com/authid/detail.uri?authorId=56676293300,4,4,19,64,54,ok,2026-12-01,2026-12-01T07:54:34+00:00
+76,อนุรักษ์วิทยา,ดร. กิติชัย รัตนะ,Kitichai Rattana,,(ไม่มีลิงก์ Scopus ในระบบ),,,,,,missing_author_id,,
+77,อนุรักษ์วิทยา,ดร. สมนิมิตร พุกงาม,Somnimirt Pukngam,57210428560,https://www.scopus.com/authid/detail.uri?authorId=57210428560,0,0,2,0,0,ok,2026-12-01,2026-12-01T07:54:35+00:00
+78,อนุรักษ์วิทยา,นาง สารัฐ รัตนะ,sarat rattana,,(ไม่มีลิงก์ Scopus ในระบบ),,,,,,missing_author_id,,
+79,อนุรักษ์วิทยา,ดร. ปิยพงษ์ ทองดีนอก,Piyapong Tongdeenok,23010399000,https://www.scopus.com/authid/detail.uri?authorId=23010399000,4,4,22,81,75,ok,2026-12-01,2026-12-01T07:54:37+00:00
+80,อนุรักษ์วิทยา,ดร. สุภัทรา ถึกสถิตย์,Supattra Thueksathit,58634813400,https://www.scopus.com/authid/detail.uri?authorId=58634813400,1,1,1,2,2,ok,2026-12-01,2026-12-01T07:54:38+00:00
+81,อนุรักษ์วิทยา,นาง เรณุกา กลับสุข,RENUKA KLABSUK,,(ไม่มีลิงก์ Scopus ในระบบ),,,,,,missing_author_id,,
+82,อนุรักษ์วิทยา,ดร. วีนัส ต่วนเครือ,Venus Tuankrua,57210184264,https://www.scopus.com/authid/detail.uri?authorId=57210184264,5,5,9,208,200,ok,2026-12-01,2026-12-01T07:54:40+00:00
+83,อนุรักษ์วิทยา,ดร. จิราภรณ์ เทียมพันธ์พงศ์,Jiraporn Teampanpong,57208801890,https://www.scopus.com/authid/detail.uri?authorId=57208801890,7,7,12,147,135,ok,2026-12-01,2026-12-01T07:54:42+00:00
+84,อนุรักษ์วิทยา,ดร. นฤมล แก้วจำปา,Naruemol Kaewjampa,55318025400,https://www.scopus.com/authid/detail.uri?authorId=55318025400,4,4,21,76,68,ok,2026-12-01,2026-12-01T07:54:43+00:00
+85,อนุรักษ์วิทยา,ดร. อุษารดี ภู่มาลี,Usaradee Phumalee,57201373533,https://www.scopus.com/authid/detail.uri?authorId=57201373533,1,1,1,11,11,ok,2026-12-01,2026-12-01T07:54:45+00:00
+86,อนุรักษ์วิทยา,ดร. พัชเรศร์ ชคัตตรัยกุล,Patchares Chacuttrikul,57203211237,https://www.scopus.com/authid/detail.uri?authorId=57203211237,2,2,2,12,12,ok,2026-12-01,2026-12-01T07:54:46+00:00
+87,อนุรักษ์วิทยา,นาย ทัชชกร เห็นสว่าง,Thatchakorn Hensawang,,(ไม่มีลิงก์ Scopus ในระบบ),,,,,,missing_author_id,,
+88,อนุรักษ์วิทยา,ดร. กนกภรณ์ แก้วสง,Kanokporn Kaewsong,,(ไม่มีลิงก์ Scopus ในระบบ),,,,,,missing_author_id,,
