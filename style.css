@@ -62,4 +62,13 @@ h2{font-size:17px;font-weight:600;margin:0 0 10px}
 .ku-footer{max-width:1100px;margin:0 auto;padding:0 20px 40px}
 details.ku-def summary{cursor:pointer;color:var(--fg-muted);font-size:13px}
 details.ku-def p{font-size:13px;line-height:1.7;margin:7px 0}
+.ku-q{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:1px 8px;white-space:nowrap;letter-spacing:.2px}
+.ku-q-1{background:rgba(47,107,79,.15);color:var(--accent)}
+.ku-q-2{background:rgba(47,120,160,.15);color:#2f78a0}
+.ku-q-3{background:rgba(184,116,46,.15);color:var(--accent2)}
+.ku-q-4{background:rgba(170,60,60,.15);color:#aa3c3c}
+@media (prefers-color-scheme: dark){
+  .ku-q-2{color:#6fb3dd}
+  .ku-q-4{color:#d98080}
+}
 @media print{.ku-btn,.ku-in,.ku-sel,.ku-topbar{display:none}}

@@ -21,19 +21,21 @@ const cell = (tr, text, cls) => { const td = document.createElement('td'); if (c
 let DATA = null; // {researchers, publications, pubLinks, deptAnnual, metricsHistory, people, depts, insights}
 
 async function loadAll() {
-  const [researchers, publications, pubLinks, deptAnnual, metricsHistory] = await Promise.all([
+  const [researchers, publications, pubLinks, deptAnnual, metricsHistory, journalMetrics] = await Promise.all([
     d3.csv('data/researchers.csv'),
     d3.csv('data/publications.csv'),
     d3.csv('data/pub_links.csv'),
     d3.csv('data/dept_annual.csv'),
     d3.csv('data/metrics_history.csv'),
+    d3.csv('data/journal_metrics.csv').catch(() => []), // may not exist yet / be empty
   ]);
   const snap = (researchers.find((r) => r.snapshot_date) || {}).snapshot_date || '';
   CUR5 = (+String(snap).slice(0, 4)) || new Date().getUTCFullYear();
+  const journalByIssn = new Map(journalMetrics.filter((j) => j.issn).map((j) => [j.issn, j]));
   const people = derivePeople(researchers, pubLinks, publications);
   const depts = deriveDepts(people, pubLinks, publications);
   const insights = deriveInsights(researchers, people, depts, publications, pubLinks);
-  return { researchers, publications, pubLinks, deptAnnual, metricsHistory, people, depts, insights };
+  return { researchers, publications, pubLinks, deptAnnual, metricsHistory, journalByIssn, people, depts, insights };
 }
 
 function derivePeople(researchers, links, pubs) {
@@ -121,9 +123,11 @@ function personPubs(rid) {
     const p = pub.get(l.eid) || {};
     const vol = [p.volume, p.issue ? '(' + p.issue + ')' : ''].join('');
     const src = [p.source_title, vol, p.pages ? 'pp. ' + p.pages : ''].filter(Boolean).join(', ');
+    const j = (DATA.journalByIssn && p.issn) ? DATA.journalByIssn.get(p.issn) : null;
     return { eid: l.eid, title: p.title || '', authors: p.authors || '', pub_year: +p.pub_year || null, source: src, doc_type: p.doc_type || '',
       cited_by: +(p.cited_by_count_snapshot || 0), author_position: +l.author_position || null, author_count: +p.author_count || null,
-      scopus_url: p.scopus_url || '', doi: p.doi || '' };
+      scopus_url: p.scopus_url || '', doi: p.doi || '',
+      quartile: j && j.highest_quartile ? j.highest_quartile : '', citescore: j && j.citescore ? j.citescore : null };
   }).sort((a, b) => (b.pub_year || 0) - (a.pub_year || 0) || b.cited_by - a.cited_by);
 }
 function personYears(pubs) {
@@ -490,7 +494,7 @@ function renderProfile(view, dept, rid) {
   pubCard.innerHTML = `<div class="ku-row"><h2>รายการผลงาน (<span id="pub-count">${pubs.length}</span>)</h2><input class="ku-in" id="pub-q" type="search" placeholder="ค้นหาชื่อเรื่อง ผู้แต่ง แหล่งตีพิมพ์" aria-label="ค้นหาผลงาน"></div>`;
   const pubWrap = el('div', 'ku-tw'); pubCard.append(pubWrap); view.append(pubCard);
   const ptable = el('table', 'ku-t');
-  ptable.innerHTML = `<thead><tr><th>#</th><th>ชื่อเรื่อง</th><th>ผู้แต่ง</th><th class="n ku-s" data-k="pub_year">ปี ↕</th><th>แหล่งตีพิมพ์</th><th>ประเภท</th><th class="n ku-s" data-k="cited_by">Cited by ↕</th></tr></thead>`;
+  ptable.innerHTML = `<thead><tr><th>#</th><th>ชื่อเรื่อง</th><th>ผู้แต่ง</th><th class="n ku-s" data-k="pub_year">ปี ↕</th><th>แหล่งตีพิมพ์</th><th>Quartile</th><th>ประเภท</th><th class="n ku-s" data-k="cited_by">Cited by ↕</th></tr></thead>`;
   const ptbody = el('tbody'); ptable.append(ptbody); pubWrap.append(ptable);
   let pstate = { key: 'pub_year', dir: -1, q: '' };
   function drawPubs() {
@@ -498,13 +502,21 @@ function renderProfile(view, dept, rid) {
     let rows = pubs.filter((r) => !q || (r.title + ' ' + r.authors + ' ' + r.source).toLowerCase().includes(q));
     rows = rows.slice().sort((a, b) => ((a[pstate.key] || 0) - (b[pstate.key] || 0)) * pstate.dir || (b.pub_year || 0) - (a.pub_year || 0));
     document.getElementById('pub-count').textContent = rows.length;
-    if (!rows.length) { const tr = el('tr'); const td = cell(tr, q ? 'ไม่พบผลงานที่ตรงกับคำค้น' : 'ไม่มีผลงานใน Scopus', 'ku-muted'); td.colSpan = 7; ptbody.replaceChildren(tr); return; }
+    if (!rows.length) { const tr = el('tr'); const td = cell(tr, q ? 'ไม่พบผลงานที่ตรงกับคำค้น' : 'ไม่มีผลงานใน Scopus', 'ku-muted'); td.colSpan = 8; ptbody.replaceChildren(tr); return; }
     ptbody.replaceChildren(...rows.map((r, i) => {
       const tr = el('tr'); cell(tr, i + 1, 'ku-muted');
       const td = el('td'); td.innerHTML = /^https:\/\//.test(r.scopus_url) ? `<a href="${r.scopus_url}" target="_blank" rel="noopener">${esc(r.title)}</a>` : esc(r.title); tr.append(td);
       const ta = cell(tr, r.authors);
       if (r.author_position) ta.append(el('div', 'ku-muted', `ผู้แต่งลำดับที่ ${r.author_position}${r.author_count ? ' จาก ' + r.author_count : ''}`));
       cell(tr, r.pub_year === null ? '—' : String(r.pub_year), 'n'); cell(tr, r.source);
+      const qtd = el('td');
+      if (r.quartile) {
+        const qn = r.quartile.replace(/\D/g, '') || '0';
+        const badge = el('span', `ku-q ku-q-${qn}`, esc(r.quartile));
+        if (r.citescore) badge.title = `CiteScore ${r.citescore}`;
+        qtd.append(badge);
+      } else { qtd.textContent = '—'; qtd.className = 'ku-muted'; }
+      tr.append(qtd);
       cell(tr, r.doc_type, 'ku-muted'); cell(tr, f(r.cited_by), 'n');
       return tr;
     }));
